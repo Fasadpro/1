@@ -1,0 +1,363 @@
+2025-11-11 19:37:52 - INFO - FasadPRO.CONFIG - Файл конфигурации не найден, используются настройки по умолчанию
+2025-11-11 19:37:52 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 19:37:52 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 19:37:52 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 19:37:52 - INFO - FasadPRO.DATABASE - Добавлен клиент: Иванов Иван Иванович (ID: 1)
+2025-11-11 19:37:52 - INFO - FasadPRO.TEST_DB - Тестовый клиент добавлен с ID: 1
+2025-11-11 19:37:52 - INFO - FasadPRO.TEST_DB - Получен клиент: Иванов Иван Иванович
+2025-11-11 19:37:52 - INFO - FasadPRO.TEST_DB - Тест базы данных пройден успешно
+2025-11-11 19:43:09 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 19:43:09 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 19:43:09 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 19:43:09 - INFO - FasadPRO.MAIN - Инициализация главного окна программы
+2025-11-11 19:43:09 - INFO - FasadPRO.MAIN - Главное окно создано
+2025-11-11 19:43:09 - INFO - FasadPRO.MAIN - Панель навигации создана
+2025-11-11 19:43:09 - INFO - FasadPRO.MAIN - Открыт раздел: ГЛАВНАЯ
+2025-11-11 19:43:10 - INFO - FasadPRO.MAIN - Запуск главного цикла программы
+2025-11-11 19:43:19 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 19:43:19 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 19:48:07 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 19:48:07 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 19:48:07 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 19:48:07 - INFO - FasadPRO.MAIN - Инициализация современного интерфейса
+2025-11-11 19:48:07 - INFO - FasadPRO.MAIN - Современное главное окно создано
+2025-11-11 19:53:41 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 19:53:41 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 19:53:41 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 19:53:41 - INFO - FasadPRO.MAIN - Инициализация современного интерфейса
+2025-11-11 19:53:41 - INFO - FasadPRO.MAIN - Современное главное окно создано
+2025-11-11 19:57:50 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 19:57:50 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 19:57:50 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 19:57:50 - INFO - FasadPRO.MAIN - Инициализация современного интерфейса
+2025-11-11 19:57:50 - INFO - FasadPRO.MAIN - Современное главное окно создано
+2025-11-11 19:57:51 - INFO - FasadPRO.MAIN - Открыт раздел: ГЛАВНАЯ
+2025-11-11 19:57:51 - INFO - FasadPRO.MAIN - Запуск современного интерфейса
+2025-11-11 20:10:22 - INFO - FasadPRO.MAIN - Завершение работы современного интерфейса
+2025-11-11 20:10:22 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 20:10:39 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 20:10:39 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 20:10:39 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 20:10:39 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 20:10:39 - INFO - FasadPRO.MAIN - Главное окно в стиле 1С создано
+2025-11-11 20:10:39 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 20:10:39 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 20:10:56 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 20:10:56 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 20:30:38 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 20:30:38 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 20:30:38 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 20:30:38 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 20:30:39 - INFO - FasadPRO.MAIN - Главное окно в стиле 1С создано
+2025-11-11 20:30:39 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 20:30:39 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 20:30:46 - INFO - FasadPRO.MAIN - Открыт раздел: Клиенты
+2025-11-11 20:30:48 - INFO - FasadPRO.MAIN - Открыт раздел: Проекты
+2025-11-11 20:30:48 - INFO - FasadPRO.MAIN - Открыт раздел: Сметы
+2025-11-11 20:30:49 - INFO - FasadPRO.MAIN - Открыт раздел: Финансы
+2025-11-11 20:30:50 - INFO - FasadPRO.MAIN - Открыт раздел: Отчеты
+2025-11-11 20:30:50 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 20:30:52 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 20:32:45 - INFO - FasadPRO.MAIN - Открыт раздел: Проекты
+2025-11-11 20:32:47 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 20:32:48 - INFO - FasadPRO.MAIN - Открыт раздел: Отчеты
+2025-11-11 20:32:48 - INFO - FasadPRO.MAIN - Открыт раздел: Финансы
+2025-11-11 20:32:49 - INFO - FasadPRO.MAIN - Открыт раздел: Сметы
+2025-11-11 20:32:49 - INFO - FasadPRO.MAIN - Открыт раздел: Проекты
+2025-11-11 20:32:50 - INFO - FasadPRO.MAIN - Открыт раздел: Клиенты
+2025-11-11 20:32:51 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 20:32:56 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 20:32:56 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 20:33:57 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 20:33:57 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 20:33:57 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 20:33:57 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 20:33:57 - INFO - FasadPRO.MAIN - Главное окно в стиле 1С создано
+2025-11-11 20:36:12 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 20:36:12 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 20:36:12 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 20:36:12 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 20:36:12 - INFO - FasadPRO.MAIN - Главное окно в стиле 1С создано
+2025-11-11 20:36:12 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 20:36:12 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 20:36:27 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 20:36:27 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 21:02:11 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 21:02:11 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 21:02:11 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 21:06:59 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 21:06:59 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 21:06:59 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 21:06:59 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 21:06:59 - INFO - FasadPRO.MAIN - Главное окно в стиле 1С создано
+2025-11-11 21:06:59 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 21:06:59 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 21:07:11 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 21:07:11 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 21:07:11 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 21:15:18 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 21:15:18 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 21:21:23 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 21:21:23 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 21:21:23 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 21:21:23 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 21:21:23 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 21:21:28 - INFO - FasadPRO.MAIN - Открыт раздел: Клиенты
+2025-11-11 21:21:30 - INFO - FasadPRO.MAIN - Открыт раздел: Проекты
+2025-11-11 21:21:31 - INFO - FasadPRO.MAIN - Открыт раздел: Сметы
+2025-11-11 21:21:31 - INFO - FasadPRO.MAIN - Открыт раздел: Финансы
+2025-11-11 21:21:31 - INFO - FasadPRO.MAIN - Открыт раздел: Отчеты
+2025-11-11 21:21:32 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 21:21:32 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 21:21:32 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 21:21:39 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 21:21:43 - INFO - FasadPRO.MAIN - Открыт раздел: Клиенты
+2025-11-11 21:21:44 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 21:21:54 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 21:21:54 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 21:21:59 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 21:21:59 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 21:44:31 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 21:44:31 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 21:44:31 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 21:44:31 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 21:44:31 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 21:44:33 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 21:44:33 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 21:44:33 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 21:45:16 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 21:45:16 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 21:50:32 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 21:50:32 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 21:50:32 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 21:50:32 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 21:50:32 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 21:50:33 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 21:50:33 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 21:50:33 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 21:51:29 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 21:51:30 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 22:06:17 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 22:06:17 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 22:06:17 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 22:06:17 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 22:06:18 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 22:06:19 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 22:06:19 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 22:06:19 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 22:06:26 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 22:06:26 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 22:18:51 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 22:18:51 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 22:18:51 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 22:18:51 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 22:18:51 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 22:18:53 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 22:18:53 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 22:18:53 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 22:19:05 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 22:19:05 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 22:29:07 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 22:29:07 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 22:29:07 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 22:29:07 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 22:29:07 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 22:29:08 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 22:29:08 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 22:29:08 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 22:30:35 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 22:30:35 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 22:35:24 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 22:35:24 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 22:35:24 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 22:35:24 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 22:35:24 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 22:35:26 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 22:35:26 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 22:35:26 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = light
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 10
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = Пучков 
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 500200813355
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 22:36:15 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 22:36:15 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = Темная
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 10
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = Пучков 
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 500200813355
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 22:36:21 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 22:36:21 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = Темная
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 15
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = Пучков 
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 500200813355
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 22:37:14 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 22:37:14 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 22:37:18 - INFO - FasadPRO.MAIN - Открыт раздел: Сметы
+2025-11-11 22:37:20 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 22:37:21 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 22:37:21 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 22:37:21 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = Темная
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 15
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = Пучков 
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 500200813355
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 22:39:41 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 22:39:41 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = Темная
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 15
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = Пучков 
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 500200813355
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = False
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 22:39:53 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 22:39:53 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 22:47:54 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 22:47:54 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 23:01:54 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 23:01:54 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 23:01:54 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 23:01:54 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 23:01:54 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 23:01:56 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 23:01:56 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 23:01:56 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:01:56 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:02:15 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:02:15 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:02:15 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:02:15 - INFO - FasadPRO.SETTINGS - Настройки сброшены к значениям по умолчанию
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = light
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 15
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = ИП Иванов Петр Сергеевич
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 23:02:24 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:02:24 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 23:03:27 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:03:27 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:03:27 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:03:27 - INFO - FasadPRO.SETTINGS - Настройки сброшены к значениям по умолчанию
+2025-11-11 23:03:35 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 23:03:35 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 23:21:10 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 23:21:10 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 23:21:10 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 23:21:10 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 23:21:10 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 23:21:11 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 23:21:11 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 23:21:11 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:21:11 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = light
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 10
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = ИП Иванов Петр Сергеевич
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 23:21:34 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:21:34 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 23:21:37 - INFO - FasadPRO.MAIN - Открыт раздел: Отчеты
+2025-11-11 23:21:37 - INFO - FasadPRO.MAIN - Открыт раздел: Финансы
+2025-11-11 23:21:38 - INFO - FasadPRO.MAIN - Открыт раздел: Сметы
+2025-11-11 23:21:38 - INFO - FasadPRO.MAIN - Открыт раздел: Проекты
+2025-11-11 23:21:39 - INFO - FasadPRO.MAIN - Открыт раздел: Клиенты
+2025-11-11 23:21:39 - INFO - FasadPRO.MAIN - Открыт раздел: Главная
+2025-11-11 23:21:42 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 23:21:42 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
+2025-11-11 23:26:46 - INFO - FasadPRO.CONFIG - Конфигурация загружена из C:\Фасад-PRO\data\config.json
+2025-11-11 23:26:46 - INFO - FasadPRO.DATABASE - Подключение к БД установлено: C:\Фасад-PRO\data/database.db
+2025-11-11 23:26:46 - INFO - FasadPRO.DATABASE - Создано таблиц: 4
+2025-11-11 23:26:46 - INFO - FasadPRO.MAIN - Инициализация интерфейса в стиле 1С
+2025-11-11 23:26:46 - INFO - FasadPRO.MAIN - Запуск интерфейса в стиле 1С
+2025-11-11 23:26:48 - INFO - FasadPRO.MAIN - Открыт раздел: Настройки
+2025-11-11 23:26:48 - INFO - FasadPRO.SETTINGS - Инициализация модуля настроек
+2025-11-11 23:26:48 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:26:48 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:26:54 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:26:54 - INFO - FasadPRO.SETTINGS - Загрузка интерфейса настроек
+2025-11-11 23:26:54 - INFO - FasadPRO.SETTINGS - Загрузка компактного интерфейса настроек
+2025-11-11 23:26:54 - INFO - FasadPRO.SETTINGS - Настройки сброшены к значениям по умолчанию
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.theme = Системная
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.font_size = 10
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.show_tooltips = True
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: ui.animations = True
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: business.entrepreneur_name = ИП Иванов Петр Сергеевич
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: business.inn = 
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: business.ogrnip = 
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: business.bank_details = 
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: business.legal_address = 
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: app.auto_save = True
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_enabled = True
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: database.path = data/database.db
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_keep_count = 3
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Настройка изменена: database.backup_time = 18:00
+2025-11-11 23:27:05 - INFO - FasadPRO.CONFIG - Конфигурация сохранена в C:\Фасад-PRO\data\config.json
+2025-11-11 23:27:05 - INFO - FasadPRO.SETTINGS - Настройки успешно сохранены
+2025-11-11 23:27:13 - INFO - FasadPRO.MAIN - Завершение работы программы
+2025-11-11 23:27:13 - INFO - FasadPRO.DATABASE - Соединение с БД закрыто
